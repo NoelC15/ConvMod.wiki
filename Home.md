@@ -30,7 +30,7 @@ of speaking time each speaker had.
 ## Installation
 To view the installation guide click on this link below. There are two options one for native installation and installing via Android Studio for usage as a developer
 
-https://docs.google.com/document/d/11TETvIdZkTQqfvoAEfFQhI7Wv1U9W6gMhUYxF6GXpNY/edit
+[view installation guide](https://docs.google.com/document/d/11TETvIdZkTQqfvoAEfFQhI7Wv1U9W6gMhUYxF6GXpNY/edit)
 
 Android Studio is required to run and use app.
 
@@ -52,7 +52,7 @@ There were some issues with the master branch so currently the most up to date v
 ## User Guide
 After installing the app follow the user guide at this link. 
 
-https://docs.google.com/document/d/11TETvIdZkTQqfvoAEfFQhI7Wv1U9W6gMhUYxF6GXpNY/edit
+[View user guide](https://docs.google.com/document/d/11TETvIdZkTQqfvoAEfFQhI7Wv1U9W6gMhUYxF6GXpNY/edit)
 
 It describes two modes which one can run the app in developer mode for testing datasets or in standalone mode for recording conversations. 
 
