@@ -1,11 +1,6 @@
 # Conversation Moderator 
 By: Noel Castillo and Albert Du
 
-## General Installation
-This app was designed in Android Studio version 2.3.2.0 using API level 23. As such, this app is optimized for phones Android phones built after the release Android Gingerbread SDK on December 6 2010. To install this app, click on this link xyzabc.apk. After being prompt to install click on the app and view the tutorial or read below for use.
-
-## For users
-
 ## Main Objective
 Isn’t it disturbing when people start to cut you off in a conversation? Wouldn’t be good if managers could have a tool 
 keep tracking tons of presentations they need to watch? What about developing a tool to support Speech Pathologists in 
@@ -34,9 +29,11 @@ of speaking time each speaker had.
 
 ## Installation
 To view the installation guide click on this link below. There are two options one for native installation and installing via Android Studio for usage as a developer
+https://docs.google.com/document/d/11TETvIdZkTQqfvoAEfFQhI7Wv1U9W6gMhUYxF6GXpNY/edit
 Android Studio is required to run and use app.
 
-First clone this project from this repository downloading the zip or use the command:
+Or if the user is familiar with git and terminal commands 
+clone this project from this repository downloading the zip or use the command:
 
 ```cmd
 git clone https://github.com/marcossilva/convMod.git
@@ -51,12 +48,12 @@ You can also use the Android Studio feature to clone the project following the i
 There were some issues with the master branch so currently the most up to date version of the application can be found under the evenSpace branch.
 
 ## User Guide
-After installing the app follow the user guide at this link. It describes two modes which one can run the app in developer mode for testing datasets or in standalone mode for recording conversations. 
+After installing the app follow the user guide at this link. https://docs.google.com/document/d/11TETvIdZkTQqfvoAEfFQhI7Wv1U9W6gMhUYxF6GXpNY/edit
+It describes two modes which one can run the app in developer mode for testing datasets or in standalone mode for recording conversations. 
 
 ## Developers Documentation
 [View developers guide with explanations ](abcef.com)
 
- 
 ## Thanks
 We would like to thank the Loyola University for this amazing opportunity, the CAPES for the funding through the BSMP program represented by IIE. We would like to thank the Professor Mark Albert for the amazing support.
 
