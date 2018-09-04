@@ -57,7 +57,7 @@ After installing the app follow the user guide.
 It describes two modes which one can run the app in developer mode for testing datasets or in standalone mode for recording conversations. 
 
 ## Developers Guide
-To view developers guide and focus of app view below
+To view developers guide and where the app needs most improvement, 
 [View Developers Guide ](https://docs.google.com/document/d/1zJDw8Z25vVH6XMn7CRnGfHt-elq2xlPYMSaKM4AsNao/edit)
 
 ## Thanks
