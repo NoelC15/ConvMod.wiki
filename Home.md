@@ -28,9 +28,9 @@ of speaking time each speaker had.
 
 
 ## Installation
-To view the installation guide click on this link below. There are two options one for native installation and installing via Android Studio for usage as a developer
+To view the installation guide click on this link below. There are two options described in this guide, one for native installation and another installation via Android Studio for usage as a developer. 
 
-[view installation guide](https://docs.google.com/document/d/11TETvIdZkTQqfvoAEfFQhI7Wv1U9W6gMhUYxF6GXpNY/edit)
+[link to installation guide](https://docs.google.com/document/d/11TETvIdZkTQqfvoAEfFQhI7Wv1U9W6gMhUYxF6GXpNY/edit)
 
 Android Studio is required to run and use app.
 
@@ -50,9 +50,9 @@ You can also use the Android Studio feature to clone the project following the i
 There were some issues with the master branch so currently the most up to date version of the application can be found under the evenSpace branch.
 
 ## User Guide
-After installing the app follow the user guide at this link. 
+After installing the app follow the user guide. 
 
-[View user guide](https://docs.google.com/document/d/11TETvIdZkTQqfvoAEfFQhI7Wv1U9W6gMhUYxF6GXpNY/edit)
+[Link to user guide](https://docs.google.com/document/d/11TETvIdZkTQqfvoAEfFQhI7Wv1U9W6gMhUYxF6GXpNY/edit)
 
 It describes two modes which one can run the app in developer mode for testing datasets or in standalone mode for recording conversations. 
 
